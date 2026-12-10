@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Julie Kim | Marketing Portfolio</title>
+<meta name="description" content="Julie (Eunbin) Kim, UC Berkeley Sociology senior. Marketing portfolio covering influencer campaigns, social content, and U.S. market entry for Korean brands.">
+<meta property="og:title" content="Julie Kim | Marketing Portfolio">
+<meta property="og:description" content="Influencer campaigns, social content, and U.S. market entry work for brands like Soonhari, Lotteria USA, FLIMEAL, LAKA, and LABO-H.">
+<meta property="og:image" content="https://cdn.myportfolio.com/d6283bd3-607f-4dd7-896c-52e22904eebd/df1d78dd-9f76-4bbd-b182-3f086deda024_rwc_337x22x623x351x623.png?h=85d39affab6ecb4b744a975f698f5c8b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #FAF7F2;
+    --card: #FFFFFF;
+    --ink: #1F1D1B;
+    --muted: #6B645D;
+    --line: #E8E1D7;
+    --accent: #B4505F;
+    --accent-soft: #F4E4E4;
+    --radius: 18px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Inter', system-ui, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.65;
+    font-size: 17px;
+  }
+  a { color: inherit; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+  h1, h2, h3 { font-family: 'Fraunces', Georgia, serif; font-weight: 600; line-height: 1.15; }
+
+  /* Nav */
+  nav {
+    position: sticky; top: 0; z-index: 10;
+    background: rgba(250,247,242,0.9);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--line);
+  }
+  nav .wrap { display: flex; justify-content: space-between; align-items: center; height: 64px; }
+  .logo { font-family: 'Fraunces', serif; font-size: 20px; font-weight: 600; text-decoration: none; }
+  .links { display: flex; gap: 28px; }
+  .links a { text-decoration: none; font-size: 15px; color: var(--muted); font-weight: 500; }
+  .links a:hover { color: var(--accent); }
+
+  /* Hero */
+  .hero { padding: 96px 0 72px; }
+  .eyebrow {
+    display: inline-block; font-size: 13px; font-weight: 600; letter-spacing: .08em;
+    text-transform: uppercase; color: var(--accent); background: var(--accent-soft);
+    padding: 6px 14px; border-radius: 999px; margin-bottom: 24px;
+  }
+  .hero h1 { font-size: clamp(40px, 6vw, 68px); max-width: 820px; }
+  .hero h1 em { font-style: italic; color: var(--accent); }
+  .hero p { font-size: 19px; color: var(--muted); max-width: 640px; margin-top: 22px; }
+  .cta { display: flex; gap: 14px; margin-top: 34px; flex-wrap: wrap; }
+  .btn {
+    display: inline-block; padding: 13px 24px; border-radius: 999px; font-weight: 600;
+    font-size: 15px; text-decoration: none; transition: transform .15s ease, background .15s ease;
+  }
+  .btn:hover { transform: translateY(-2px); }
+  .btn-primary { background: var(--ink); color: #fff; }
+  .btn-ghost { border: 1.5px solid var(--ink); }
+
+  /* Stats */
+  .stats {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px;
+    border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+    padding: 36px 0;
+  }
+  .stat b { display: block; font-family: 'Fraunces', serif; font-size: 40px; font-weight: 600; color: var(--accent); }
+  .stat span { font-size: 14px; color: var(--muted); }
+
+  /* Sections */
+  section { padding: 88px 0 0; }
+  .section-head { display: flex; justify-content: space-between; align-items: end; margin-bottom: 36px; gap: 20px; }
+  .section-head h2 { font-size: 40px; }
+  .section-head p { color: var(--muted); max-width: 420px; }
+
+  /* Project grid */
+  .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+  .card {
+    background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+    overflow: hidden; text-decoration: none; display: flex; flex-direction: column;
+    transition: transform .2s ease, box-shadow .2s ease;
+  }
+  .card:hover { transform: translateY(-4px); box-shadow: 0 16px 40px rgba(31,29,27,.08); }
+  .cover {
+    aspect-ratio: 16 / 9; background: linear-gradient(135deg, var(--accent-soft), #EDE3D5);
+    background-size: cover; background-position: center;
+  }
+  .card-body { padding: 24px 26px 28px; }
+  .meta { font-size: 13px; font-weight: 600; color: var(--accent); text-transform: uppercase; letter-spacing: .06em; }
+  .card h3 { font-size: 26px; margin: 8px 0 10px; }
+  .card p { color: var(--muted); font-size: 16px; }
+
+  /* Case studies */
+  .case {
+    background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 48px; margin-bottom: 28px; scroll-margin-top: 90px;
+  }
+  .case-top { display: grid; grid-template-columns: 1fr 1.4fr; gap: 40px; }
+  .case h3 { font-size: 34px; margin: 8px 0 14px; }
+  .case .lead { color: var(--muted); }
+  .case-cover { border-radius: 12px; aspect-ratio: 16/9; background-size: cover; background-position: center;
+    background-color: var(--accent-soft); }
+  .work { margin-top: 36px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+  .work-item { border-top: 2px solid var(--ink); padding-top: 16px; }
+  .work-item h4 { font-size: 17px; font-weight: 600; margin-bottom: 6px; }
+  .work-item p { color: var(--muted); font-size: 15.5px; }
+  .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+  .tag { font-size: 13px; padding: 5px 12px; border-radius: 999px; background: var(--bg); border: 1px solid var(--line); }
+  .ext { display: flex; flex-wrap: wrap; gap: 18px; margin-top: 28px; }
+  .ext a { font-size: 15px; font-weight: 600; color: var(--accent); text-decoration: none; }
+  .ext a:hover { text-decoration: underline; }
+
+  /* About */
+  .about { display: grid; grid-template-columns: 1fr 1.5fr; gap: 56px; align-items: start; }
+  .portrait {
+    border-radius: var(--radius); aspect-ratio: 4/5; background-size: cover; background-position: center;
+    background-color: var(--accent-soft);
+  }
+  .about-text p { margin-bottom: 18px; font-size: 18px; }
+  .about-text p:first-of-type { font-family: 'Fraunces', serif; font-size: 24px; line-height: 1.4; }
+
+  /* Contact */
+  .contact {
+    margin: 96px 0 0; background: var(--ink); color: #fff; border-radius: var(--radius);
+    padding: 64px 48px; text-align: center;
+  }
+  .contact h2 { font-size: 44px; }
+  .contact p { color: #CFC8BF; margin: 14px auto 30px; max-width: 520px; }
+  .contact .btn-primary { background: var(--accent); }
+  .contact .btn-ghost { border-color: #fff; color: #fff; }
+  .contact .cta { justify-content: center; }
+
+  footer { text-align: center; color: var(--muted); font-size: 14px; padding: 40px 0 48px; }
+
+  @media (max-width: 820px) {
+    .links { gap: 18px; }
+    .links a.hide-sm { display: none; }
+    .stats { grid-template-columns: repeat(2, 1fr); row-gap: 28px; }
+    .grid, .case-top, .work, .about { grid-template-columns: 1fr; }
+    .case { padding: 28px; }
+    .section-head { flex-direction: column; align-items: start; }
+    .portrait { max-width: 360px; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a href="#top" class="logo">Julie Kim</a>
+    <div class="links">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact" class="hide-sm">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero wrap" id="top">
+  <span class="eyebrow">Marketing Portfolio</span>
+  <h1>Helping brands connect with <em>new audiences</em> in new markets.</h1>
+  <p>I'm Julie (Eunbin) Kim, a Sociology senior at UC Berkeley. I've worked on influencer campaigns, social content, and market research for brands entering the U.S. market.</p>
+  <div class="cta">
+    <a href="#work" class="btn btn-primary">See my work</a>
+    <a href="mailto:eunbink@berkeley.edu" class="btn btn-ghost">Get in touch</a>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="stats">
+    <div class="stat"><b>300+</b><span>U.S. creators identified for Soonhari</span></div>
+    <div class="stat"><b>20+</b><span>Influencer partnerships coordinated</span></div>
+    <div class="stat"><b>600+</b><span>Survey responses analyzed for LAKA</span></div>
+    <div class="stat"><b>8</b><span>Student analysts recruited and managed</span></div>
+  </div>
+</div>
+
+<section id="work" class="wrap">
+  <div class="section-head">
+    <h2>Selected Work</h2>
+    <p>Campaigns, content, and research across agencies, startups, and campus organizations.</p>
+  </div>
+
+  <div class="grid">
+    <a class="card" href="#urban-creator">
+      <div class="cover" style="background-image:url('https://cdn.myportfolio.com/d6283bd3-607f-4dd7-896c-52e22904eebd/df1d78dd-9f76-4bbd-b182-3f086deda024_rwc_337x22x623x351x623.png?h=85d39affab6ecb4b744a975f698f5c8b')"></div>
+      <div class="card-body">
+        <div class="meta">Marketing Intern · 2026</div>
+        <h3>Urban Creator Inc</h3>
+        <p>Influencer campaigns and Instagram Reels for Soonhari and Lotteria USA, plus cultural event planning in Los Angeles.</p>
+      </div>
+    </a>
+    <a class="card" href="#flimeal">
+      <div class="cover" style="background-image:url('https://cdn.myportfolio.com/d6283bd3-607f-4dd7-896c-52e22904eebd/b43b9994-15ba-4329-9cbe-e09d3ca29244_rwc_0x261x1200x676x1200.jpg?h=445207288e4f8c6677ed7aa297f74017')"></div>
+      <div class="card-body">
+        <div class="meta">U.S. Market Entry · 2026</div>
+        <h3>FLIMEAL</h3>
+        <p>Campus tastings and Instagram Reels to build awareness for a Korean protein shake brand entering the U.S.</p>
+      </div>
+    </a>
+    <a class="card" href="#idea-factory">
+      <div class="cover" style="background-image:url('https://cdn.myportfolio.com/d6283bd3-607f-4dd7-896c-52e22904eebd/b9ab9310-0b25-4eef-a7a7-2b9e4b8efcba_car_16x9.jpg?h=fb3b8b64797a9c2fb0a4da7b11eacd44')"></div>
+      <div class="card-body">
+        <div class="meta">Student Consulting · 2025</div>
+        <h3>Idea Factory</h3>
+        <p>Gen Z research, TikTok strategy, and campus activations for Korean beauty brands LABO-H and LAKA.</p>
+      </div>
+    </a>
+    <a class="card" href="#her-campus">
+      <div class="cover" style="background-image:url('https://cdn.myportfolio.com/d6283bd3-607f-4dd7-896c-52e22904eebd/2e92ed23-87d8-4a53-9129-de5139198289_car_16x9.png?h=a006f88169e6cec450d5abe8e39da6a7')"></div>
+      <div class="card-body">
+        <div class="meta">Marketing Member · 2025</div>
+        <h3>Her Campus Media</h3>
+        <p>Campus campaigns and a social event at UC Berkeley to build Nair brand awareness among Gen Z.</p>
+      </div>
+    </a>
+  </div>
+</section>
+
+<section class="wrap">
+  <!-- Urban Creator -->
+  <article class="case" id="urban-creator">
+    <div class="case-top">
+      <div>
+        <div class="meta">Marketing Intern · Summer 2026</div>
+        <h3>Urban Creator Inc</h3>
+        <p class="lead">A creative marketing agency that connects brands with U.S. audiences. I supported influencer campaigns, social content, and cultural events.</p>
+        <div class="tags">
+          <span class="tag">Influencer Marketing</span><span class="tag">Instagram Reels</span><span class="tag">TikTok</span><span class="tag">Event Planning</span>
+        </div>
+      </div>
+      <div class="case-cover" style="background-image:url('https://cdn.myportfolio.com/d6283bd3-607f-4dd7-896c-52e22904eebd/df1d78dd-9f76-4bbd-b182-3f086deda024_rwc_337x22x623x351x623.png?h=85d39affab6ecb4b744a975f698f5c8b')"></div>
+    </div>
+    <div class="work">
+      <div class="work-item">
+        <h4>Soonhari Influencer Campaign</h4>
+        <p>Identified 300+ U.S. creators, from micro to mega influencers, and coordinated 20+ partnerships across Instagram and TikTok.</p>
+      </div>
+      <div class="work-item">
+        <h4>Lotteria USA Social Marketing</h4>
+        <p>Planned and produced Instagram Reels from first concept to final edit, including Reels featuring Soonhari creator collaborations.</p>
+      </div>
+      <div class="work-item">
+        <h4>Los Angeles Korean Film Festival</h4>
+        <p>Helped plan the first festival with the Korean Cultural Center Los Angeles by researching other festivals' programs and coordinating the event schedule.</p>
+      </div>
+      <div class="work-item">
+        <h4>United Airlines x Korea Tourism Organization</h4>
+        <p>Researched Korean cultural activities for United's first Newark to Incheon flight, reached out to event partners, and proposed a welcome kit for passengers.</p>
+      </div>
+    </div>
+    <div class="ext">
+      <a href="https://juliek0703.myportfolio.com/urban-creator-inc-2" target="_blank" rel="noopener">Watch the Reels ↗</a>
+    </div>
+  </article>
+
+  <!-- FLIMEAL -->
+  <article class="case" id="flimeal">
+    <div class="case-top">
+      <div>
+        <div class="meta">U.S. Market Entry · 2026</div>
+        <h3>FLIMEAL</h3>
+        <p class="lead">Our team helped FLIMEAL, a Korean protein shake brand, build awareness as it entered the U.S. market through its global Instagram and sampling events at UC Berkeley.</p>
+        <div class="tags">
+          <span class="tag">Product Sampling</span><span class="tag">Consumer Feedback</span><span class="tag">Instagram Reels</span>
+        </div>
+      </div>
+      <div class="case-cover" style="background-image:url('https://cdn.myportfolio.com/d6283bd3-607f-4dd7-896c-52e22904eebd/b43b9994-15ba-4329-9cbe-e09d3ca29244_rwc_0x261x1200x676x1200.jpg?h=445207288e4f8c6677ed7aa297f74017')"></div>
+    </div>
+    <div class="work">
+      <div class="work-item">
+        <h4>Student Interviews and Campus Tastings</h4>
+        <p>Introduced students to the shakes and gathered their feedback during tastings.</p>
+      </div>
+      <div class="work-item">
+        <h4>Reels Content</h4>
+        <p>Produced Instagram Reels with student reactions, recipes made with FLIMEAL, and vlog style day in the life videos.</p>
+      </div>
+    </div>
+    <div class="ext">
+      <a href="https://www.instagram.com/flimeal_global/" target="_blank" rel="noopener">Instagram ↗</a>
+      <a href="https://www.tiktok.com/@flimeal_us" target="_blank" rel="noopener">TikTok ↗</a>
+      <a href="https://juliek0703.myportfolio.com/flimeal" target="_blank" rel="noopener">See the Reels ↗</a>
+    </div>
+  </article>
+
+  <!-- Idea Factory -->
+  <article class="case" id="idea-factory">
+    <div class="case-top">
+      <div>
+        <div class="meta">Student Consulting · 2025</div>
+        <h3>Idea Factory</h3>
+        <p class="lead">A creative consulting agency run by UC Berkeley students, offering marketing and advertising solutions through strategy, interactive concepts, and production.</p>
+        <div class="tags">
+          <span class="tag">Team Leadership</span><span class="tag">Market Research</span><span class="tag">TikTok Strategy</span><span class="tag">Campus Activations</span>
+        </div>
+      </div>
+      <div class="case-cover" style="background-image:url('https://cdn.myportfolio.com/d6283bd3-607f-4dd7-896c-52e22904eebd/b9ab9310-0b25-4eef-a7a7-2b9e4b8efcba_car_16x9.jpg?h=fb3b8b64797a9c2fb0a4da7b11eacd44')"></div>
+    </div>
+    <div class="work">
+      <div class="work-item">
+        <h4>LABO-H by Amorepacific</h4>
+        <p>Recruited and managed a team of eight student analysts. Led Gen Z focused competitive research, TikTok strategy, and on campus activations, using real time consumer insights to refine content and go to market strategy.</p>
+      </div>
+      <div class="work-item">
+        <h4>LAKA</h4>
+        <p>Ran market research, competitor analysis, and surveys on purchase behavior for this Korean gender neutral beauty brand. Analyzed 600+ survey responses, designed pop up activations, and delivered a final strategy presentation.</p>
+      </div>
+    </div>
+    <div class="ext">
+      <a href="https://juliek0703.myportfolio.com/idea-factory" target="_blank" rel="noopener">See the full project ↗</a>
+    </div>
+  </article>
+
+  <!-- Her Campus -->
+  <article class="case" id="her-campus">
+    <div class="case-top">
+      <div>
+        <div class="meta">Marketing Member · 2025</div>
+        <h3>Her Campus Media</h3>
+        <p class="lead">Her Campus is a media platform for college women, written by student journalists from 360+ chapters in 11 countries. I joined the UC Berkeley chapter to grow its brand on campus and online.</p>
+        <div class="tags">
+          <span class="tag">Brand Partnerships</span><span class="tag">Event Marketing</span><span class="tag">Gen Z</span>
+        </div>
+      </div>
+      <div class="case-cover" style="background-image:url('https://cdn.myportfolio.com/d6283bd3-607f-4dd7-896c-52e22904eebd/2e92ed23-87d8-4a53-9129-de5139198289_car_16x9.png?h=a006f88169e6cec450d5abe8e39da6a7')"></div>
+    </div>
+    <div class="work">
+      <div class="work-item">
+        <h4>Nair Campus Campaign</h4>
+        <p>Ran campus campaigns for Nair to build awareness among Gen Z, including a Her Campus social event at UC Berkeley with product giveaways and an interactive brand experience.</p>
+      </div>
+      <div class="work-item">
+        <h4>Social Engagement</h4>
+        <p>The campaign drove social media engagement and helped position Nair as a fun and accessible brand.</p>
+      </div>
+    </div>
+    <div class="ext">
+      <a href="https://www.hercampus.com/school/uc-berkeley/" target="_blank" rel="noopener">UC Berkeley Chapter ↗</a>
+      <a href="https://vt.tiktok.com/ZSHq9Peqw/" target="_blank" rel="noopener">Nair TikTok ↗</a>
+    </div>
+  </article>
+</section>
+
+<section id="about" class="wrap">
+  <div class="about">
+    <div class="portrait" style="background-image:url('https://cdn.myportfolio.com/d6283bd3-607f-4dd7-896c-52e22904eebd/93596684-d3d0-4a0c-9fe9-d6d84b0b28a5_rwc_566x318x1186x668x1186.JPG?h=21fa13112c7a18f4e0409c9beb077255')"></div>
+    <div class="about-text">
+      <h2 style="font-size:40px;margin-bottom:24px;">About Me</h2>
+      <p>Hi, I'm Julie (Eunbin) Kim! I'm a senior studying sociology at UC Berkeley, graduating in May 2027. After graduation, I'll be joining the Master in Management (MiM) program at the University of Chicago Booth School of Business.</p>
+      <p>I grew up in South Korea and started college in Hawaiʻi before transferring to Berkeley. One of my favorite parts of living in different places has been hearing people's stories and learning how their experiences shape what matters to them. That curiosity is a big part of why I chose to study sociology.</p>
+      <p>It's also what drew me to marketing. I've created social media content, coordinated influencer campaigns, and researched how people discover new products. I'm especially interested in how marketing and finance come together when a brand enters a new market. I'd love to help a brand decide which customers to focus on, how to price its products, and where to invest its marketing budget.</p>
+      <p>In my free time, I like playing tennis and golf, checking out cafés, and trying new restaurants. I also love discovering new brands in beauty, food and drink, and tech.</p>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="contact" id="contact">
+    <h2>Let's connect</h2>
+    <p>I'm always happy to talk about brands, marketing, and new opportunities.</p>
+    <div class="cta">
+      <a href="mailto:eunbink@berkeley.edu" class="btn btn-primary">Email me</a>
+      <a href="https://www.linkedin.com/in/julie-kim-e/" target="_blank" rel="noopener" class="btn btn-ghost">LinkedIn</a>
+    </div>
+  </div>
+</div>
+
+<footer>© 2026 Julie Kim</footer>
+
+</body>
+</html>
